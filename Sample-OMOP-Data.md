@@ -34,3 +34,5 @@ Because this dataset is all that is queried, there is no need to populate OMOP V
 - `person` schema mismatch (test vs 5.3.1 script)
   - extra `death_datetime` column
     - ignore it
+
+[Sample Data only]: https://github.com/link-lite/hutch/releases/tag/omop-5.3-sample-data
