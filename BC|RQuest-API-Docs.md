@@ -15,7 +15,11 @@ However, provided here is some supporting documentation, particularly around exp
 
 ## Supporting documents
 
+These documents contain request and response payload schema.
 
+- PDF: [BC|RQUEST Client API - protocol v2 (April 2022)](https://github.com/link-lite/hutch/files/8940074/PD-1129021445-010422-1458.pdf)
+- PDF: [BC_RQUEST API Summary (Sep 2021)](https://github.com/link-lite/hutch/files/8940071/BC_RQUEST.API.Summary.-.Sep.2021.pdf)
 
 ## Internal development notes
+
 
