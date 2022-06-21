@@ -1,4 +1,6 @@
-# [Home](Home)
+# 📤🐇 Hutch Wiki
+
+# [🏡Home](Home)
 
 # **BC|OS (RQuest)**
 
