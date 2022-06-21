@@ -1,6 +1,6 @@
 # Open API (Swagger)
 
-The primary source of documentation for BC | OS API v2 should be the service's OpenAPI (Swagger) spec.
+The primary source of documentation for BC|OS API v2 should be the service's OpenAPI (Swagger) spec.
 
 The best way to access this is on an instance of RQuest: `http(s)://<rquest-domain(:port)>/bcos-rest/swagger-ui.html#/`
 
