@@ -22,4 +22,4 @@ These documents contain request and response payload schema.
 
 ## Internal development notes
 
-
+The development team has a test Rquest instance. Developers can get suitable details for `rquest-domain`, `rquest-collection-id`, and Basic Auth credentials via Teams.
