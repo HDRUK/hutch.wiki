@@ -4,7 +4,7 @@ The HUTCH 1.x Agent (like the proof of concept before it) currently only queries
 
 https://github.com/OHDSI/CommonDataModel
 
-Follow the instructions / use the scripts for your preferred RDBMS Provider. The HUTCH Stack is developed against PostgreSQL.
+Follow the instructions / use the scripts for your preferred RDBMS Provider. The Hutch Stack is developed against PostgreSQL.
 
 Versioned script archives, with per platform guidance, can be downloaded from the GitHub Releases.
 
