@@ -3,9 +3,9 @@ The primary source of documentation for BC|RQuest API v2 should be the service's
 However, provided here is some supporting documentation, particularly around expected payload schema, not currently provided in the OpenAPI spec.
 
 > ℹ️
-> Note that HUTCH 1.x uses the new "tasks" API, not the deprecated "connector" API (which was used by the original proof-of-concept).
+> Note that Hutch 1.x uses the new "tasks" API, not the deprecated "connector" API (which was used by the original proof-of-concept).
 
-## Example usage relevant to HUTCH
+## Example usage relevant to Hutch
 
 ### Getting the next query job
 
