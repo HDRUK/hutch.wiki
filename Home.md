@@ -1,4 +1,4 @@
-This wiki contains detailed usage documentation, and also documentation and guidance for development of the HUTCH stack (e.g. for integrating with external sources)
+This wiki contains detailed usage documentation, and also documentation and guidance for development of the Hutch stack (e.g. for integrating with external sources)
 
 Current documentation here:
 - [BC|RQuest API docs](BC%7CRQuest-API-Docs)
