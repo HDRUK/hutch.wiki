@@ -8,7 +8,6 @@ The best way to access this is on an instance of RQuest: `http(s)://<rquest-doma
 
 [This page](bcos-api-swagger) provides a snapshot of the OpenAPI spec in JSON for where that may be useful.
 
-
 # Supporting Documentation
 
 Provided here is some supporting documentation, particularly around expected payload schema, not currently provided in the OpenAPI spec.
@@ -23,6 +22,31 @@ Provided here is some supporting documentation, particularly around expected pay
 - Make a GET Request to `http(s)://<rquest-domain(:port)>/bcos-rest/api/task/nextjob/<rquest-collection-id>.a`
   - note the `.a` after the collection id, which indicates the type of job (query).
 - Authenticate the request with a "Basic Auth" header.
+
+### Posting results
+
+- Make a POST Request to `http(s)://<rquest-domain(:port)>/bcos-rest/api/task/result/<uuid>/<rquest-collection-id>}`
+- Authenticate the request with a "Basic Auth" header.
+
+  **Request Body**
+  
+  `{
+    "collection_id": "RQ-CC-3278e0f7-b22d-4806-a654-700de32e11cc",
+    "status": "OK"
+    "protocolVersion": "2",
+    "queryResult": {
+    "count": 765,
+    "files": []
+    }
+  }`
+  
+  **Response Codes**:
+   Success Code|Content
+    ---|---
+    200|Job Saved|
+    404|UUID not found; Collection ID not found
+    500|Job submitting failed null
+
 
 ## Supporting documents
 
