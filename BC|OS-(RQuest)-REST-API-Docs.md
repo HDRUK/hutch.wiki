@@ -30,7 +30,8 @@ Provided here is some supporting documentation, particularly around expected pay
 
   **Request Body**
   
-  `{
+  ```
+  {
     "collection_id": "RQ-CC-3278e0f7-b22d-4806-a654-700de32e11cc",
     "status": "OK"
     "protocolVersion": "2",
@@ -38,7 +39,8 @@ Provided here is some supporting documentation, particularly around expected pay
     "count": 765,
     "files": []
     }
-  }`
+  }
+  ```
   
   **Response Codes**:
    Success Code|Content
