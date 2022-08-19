@@ -1,0 +1,11 @@
+# Manager
+Set the environment to `Production`:
+- `ASPNETCORE_ENVIRONMENT=Production`
+
+Set the database connection string as an environment variable:
+- `ASPNETCORE_ConnectionStrings_Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
+  - **Host**: the URL to your database server. If running in docker-compose, use the DB service name.
+  - **Username**: the username for the DB
+  - **Password**: the password for the DB
+  - **Port**: the port number for the DB, e.g. 5432 for postgres
+  - **Database**: the name of the DB on the server
