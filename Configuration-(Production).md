@@ -14,8 +14,7 @@ Set the database connection string as an environment variable:
   - **Database**: the name of the DB on the server
 
 # Database
-Set the DB username:
 - `POSTGRES_USER=<username>`
 - `POSTGRES_PASSWORD=<password>`
   - **Generate a good random one!**
-- `POSTGRES_DB=<db name>
+- `POSTGRES_DB=<db name>`
