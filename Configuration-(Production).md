@@ -39,6 +39,9 @@ Set up the data source configuration:
 - `DATASOURCE_DB_PASSWORD=<password>`
 - The `DATASOURCE_DB_` settings may be different to the ones in [Database](#database)
 
+Set up with manager connection:
+- `MANAGER_URL=<url to manager>`
+  - `https://<host>[:port]` NB: if using docker-compose, `host` is the service name
 
 # Database
 - `POSTGRES_USER=<username>`
