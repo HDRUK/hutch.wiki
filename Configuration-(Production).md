@@ -21,6 +21,15 @@ Set the message queue credentials:
 - `ASPNETCORE_JobQueue_Password=<password>`
   - the password of the message queue. NB: use the same one from [Message Queue](#message-queue)
 
+# Agent
+Set up the logging DB:
+- `LOG_DB_HOST=<host>`
+- `LOG_DB_DATABASE=<db name>`
+- `LOG_DB_USERNAME=<username>`
+- `LOG_DB_PASSWORD=<password>`
+  - **Generate a good random one!**
+- These settings may be different to the ones in [Database](#database)
+
 # Database
 - `POSTGRES_USER=<username>`
 - `POSTGRES_PASSWORD=<password>`
