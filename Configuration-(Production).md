@@ -18,3 +18,9 @@ Set the database connection string as an environment variable:
 - `POSTGRES_PASSWORD=<password>`
   - **Generate a good random one!**
 - `POSTGRES_DB=<db name>`
+
+# Message Queue
+Change the default user / password for queue and manager.
+- `RABBITMQ_DEFAULT_USER=<username>`
+- `RABBITMQ_DEFAULT_PASS=<password>`
+  - **Generate a good random one!**
