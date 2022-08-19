@@ -12,3 +12,10 @@ Set the database connection string as an environment variable:
   - **Password**: the password for the DB
   - **Port**: the port number for the DB, e.g. 5432 for postgres
   - **Database**: the name of the DB on the server
+
+# Database
+Set the DB username:
+- `POSTGRES_USER=<username>`
+- `POSTGRES_PASSWORD=<password>`
+  - **Generate a good random one!**
+- `POSTGRES_DB=<db name>
