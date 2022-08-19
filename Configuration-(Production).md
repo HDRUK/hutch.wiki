@@ -30,6 +30,16 @@ Set up the logging DB:
   - **Generate a good random one!**
 - These settings may be different to the ones in [Database](#database)
 
+Set up the data source configuration:
+- `DATASOURCE_NAME=<name>`
+  - this will also be the name of the queue on the message queue server for the data source
+- `DATASOURCE_DB_HOST=<host>`
+- `DATASOURCE_DB_DATABASE=<db>`
+- `DATASOURCE_DB_USERNAME=<username>`
+- `DATASOURCE_DB_PASSWORD=<password>`
+- The `DATASOURCE_DB_` settings may be different to the ones in [Database](#database)
+
+
 # Database
 - `POSTGRES_USER=<username>`
 - `POSTGRES_PASSWORD=<password>`
