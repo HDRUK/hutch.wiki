@@ -2,6 +2,9 @@
 Set the environment to `Production`:
 - `ASPNETCORE_ENVIRONMENT=Production`
 
+Set the URLS:
+- `ASPNETCORE_URLS=https://+:443;http://+:80`
+
 Set the database connection string as an environment variable:
 - `ASPNETCORE_ConnectionStrings_Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
   - **Host**: the URL to your database server. If running in docker-compose, use the DB service name.
