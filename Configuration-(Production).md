@@ -13,6 +13,14 @@ Set the database connection string as an environment variable:
   - **Port**: the port number for the DB, e.g. 5432 for postgres
   - **Database**: the name of the DB on the server
 
+Set the message queue credentials:
+- `ASPNETCORE_JobQueue_HostName=<host name>`
+  - the host of the rabbitmq server. If using docker-compose, use the queue service name.
+- `ASPNETCORE_JobQueue_UserName=<username>`
+  - the username of the message queue. NB: use the same one from [Message Queue](#message-queue)
+- `ASPNETCORE_JobQueue_Password=<password>`
+  - the password of the message queue. NB: use the same one from [Message Queue](#message-queue)
+
 # Database
 - `POSTGRES_USER=<username>`
 - `POSTGRES_PASSWORD=<password>`
