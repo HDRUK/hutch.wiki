@@ -6,7 +6,7 @@ Set the URLS:
 - `ASPNETCORE_URLS=https://+:443;http://+:80`
 
 Set the database connection string as an environment variable:
-- `ASPNETCORE_ConnectionStrings_Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
+- `ASPNETCORE_ConnectionStrings__Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
   - **Host**: the URL to your database server. If running in docker-compose, use the DB service name.
   - **Username**: the username for the DB
   - **Password**: the password for the DB
@@ -14,11 +14,11 @@ Set the database connection string as an environment variable:
   - **Database**: the name of the DB on the server
 
 Set the message queue credentials:
-- `ASPNETCORE_JobQueue_HostName=<host name>`
+- `ASPNETCORE_JobQueue__HostName=<host name>`
   - the host of the rabbitmq server. If using docker-compose, use the queue service name.
-- `ASPNETCORE_JobQueue_UserName=<username>`
+- `ASPNETCORE_JobQueue__UserName=<username>`
   - the username of the message queue. NB: use the same one from [Message Queue](#message-queue)
-- `ASPNETCORE_JobQueue_Password=<password>`
+- `ASPNETCORE_JobQueue__Password=<password>`
   - the password of the message queue. NB: use the same one from [Message Queue](#message-queue)
 
 # Agent
