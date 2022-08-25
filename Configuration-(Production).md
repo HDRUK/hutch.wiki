@@ -43,6 +43,10 @@ Set up with manager connection:
 - `MANAGER_URL=<url to manager>`
   - `https://<host>[:port]` NB: if using docker-compose, `host` is the service name
 
+Set up the message queue connection:
+- `MSG_QUEUE_HOST=<host>`
+  - the host of the rabbitmq server. If using docker-compose, use the queue service name. Needs to match `ASPNETCORE_JobQueue__HostName` above.
+
 # Database
 - `POSTGRES_USER=<username>`
 - `POSTGRES_PASSWORD=<password>`
