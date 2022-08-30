@@ -5,6 +5,12 @@ Set the environment to `Production`:
 Set the URLS:
 - `ASPNETCORE_URLS=https://+:443;http://+:80`
 
+Set the SSL certificates:
+- `ASPNETCORE_Kestrel__Default__Path=<path>`
+  - **path**: the path to the `.pem` file
+- `ASPNETCORE_Kestrel__Default__KeyPath=<path>`
+  - **path**: the path to the `.key` file
+
 Set the database connection string as an environment variable:
 - `ASPNETCORE_ConnectionStrings__Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
   - **Host**: the URL to your database server. If running in docker-compose, use the DB service name.
