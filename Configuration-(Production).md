@@ -6,9 +6,9 @@ Set the URLS:
 - `ASPNETCORE_URLS=https://+:443;http://+:80`
 
 Set the SSL certificates:
-- `ASPNETCORE_Kestrel__Default__Path=<path>`
+- `ASPNETCORE_Kestrel__Certificates__Default__Path=<path>`
   - **path**: the path to the `.pem` file
-- `ASPNETCORE_Kestrel__Default__KeyPath=<path>`
+- `ASPNETCORE_Kestrel__Certificates__Default__KeyPath=<path>`
   - **path**: the path to the `.key` file
 
 Set the database connection string as an environment variable:
