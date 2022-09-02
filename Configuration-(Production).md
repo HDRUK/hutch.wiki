@@ -7,7 +7,7 @@ Set the SSL certificates:
   - **path**: the path to the `.pem` file
 - `ASPNETCORE_Kestrel__Certificates__Default__KeyPath=<path>`
   - **path**: the path to the `.key` file
-- If you are using Docker, these paths must be the paths to the certs **inside the container**. You will also need to mount the location of the certificate to the container.
+- If you are using Docker, these paths must be the paths to the certs **inside the container**. You will also need to mount the location of the certificate to the container. e.g. the directory for the certificate could be `/certs` inside the container.
 
 Set the database connection string as an environment variable:
 - `ASPNETCORE_ConnectionStrings__Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
