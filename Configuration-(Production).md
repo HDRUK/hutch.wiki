@@ -2,14 +2,12 @@
 Set the environment to `Production`:
 - `ASPNETCORE_ENVIRONMENT=Production`
 
-Set the URLS:
-- `ASPNETCORE_URLS=https://+:443;http://+:80`
-
 Set the SSL certificates:
 - `ASPNETCORE_Kestrel__Certificates__Default__Path=<path>`
   - **path**: the path to the `.pem` file
 - `ASPNETCORE_Kestrel__Certificates__Default__KeyPath=<path>`
   - **path**: the path to the `.key` file
+- If you are using Docker, these paths must be the paths to the certs **inside the container**. You will also need to mount the location of the certificate to the container.
 
 Set the database connection string as an environment variable:
 - `ASPNETCORE_ConnectionStrings__Default=Host=<host>;Username=<username>;Port=<port>;Password=<password>;Database=<db>`
